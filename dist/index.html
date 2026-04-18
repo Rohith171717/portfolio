@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RohithKanna M | Full Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/assets/index-BkRsAp26.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-SURUQGAe.css">
+  </head>
+  <body>
+    <div id="canvas-container"></div>
+
+    <!-- Left Sidebar Nav -->
+    <nav class="side-nav">
+      <div class="nav-logo">RK<span class="dot">.</span></div>
+      <ul class="nav-items">
+        <li data-target="home" class="active">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+          <span>Home</span>
+        </li>
+        <li data-target="school">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"/>
+          </svg>
+          <span>School</span>
+        </li>
+        <li data-target="college">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22V12h6v10"/><path d="M12 2v4"/>
+          </svg>
+          <span>College</span>
+        </li>
+        <li data-target="work">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/>
+          </svg>
+          <span>Work</span>
+        </li>
+      </ul>
+      <div id="theme-toggle" class="theme-btn" title="Toggle Theme">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      </div>
+    </nav>
+
+    <!-- WASD Keys Hint (desktop) -->
+    <div class="wasd-hint">
+      <div class="wkey">W</div>
+      <div class="wasd-row"><div class="wkey">A</div><div class="wkey">S</div><div class="wkey">D</div></div>
+      <p>or click to ride</p>
+    </div>
+
+    <!-- Mobile Joystick -->
+    <div id="joystick" class="joystick">
+      <div id="joystick-knob" class="joystick-knob"></div>
+    </div>
+
+    <!-- Panels -->
+    <div id="ui-panels">
+      <div id="panel-home" class="panel active">
+        <div class="hero-section">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">RohithKanna M</h1>
+          <div class="hero-role">Full Stack Developer</div>
+          <p class="hero-desc">Passionate full stack developer with experience in building modern web applications using scalable technologies. Skilled in both frontend and backend development, with a growing interest in AI and 3D web technologies.</p>
+          <div class="hero-cta"><span class="pulse-dot"></span><span>Use WASD to ride or click a marker</span></div>
+        </div>
+      </div>
+
+      <div id="panel-school" class="panel">
+        <div class="chapter-badge ch-school">Chapter 1</div>
+        <h1>School Life</h1>
+        <p class="chapter-sub">Thiagarajar Model HSS — Madurai</p>
+        <p>Completed 10th and 12th at Thiagarajar Model Higher Secondary School, Madurai, Tamil Nadu. Built a strong academic foundation and developed an early interest in computers and technology.</p>
+        <div class="info-grid">
+          <div class="info-item"><span class="info-label">School</span><span>Thiagarajar Model HSS</span></div>
+          <div class="info-item"><span class="info-label">Location</span><span>Madurai, Tamil Nadu</span></div>
+        </div>
+        <div class="nav-hint"><span class="hint-dot ch-college"></span>Ride ahead to College →</div>
+      </div>
+
+      <div id="panel-college" class="panel">
+        <div class="chapter-badge ch-college">Chapter 2</div>
+        <h1>College Life</h1>
+        <p class="chapter-sub">Thiagarajar College — B.Sc Computer Science</p>
+        <p>Gained core knowledge in programming, data structures, and software development. Started working on real-world projects and strengthened problem-solving skills.</p>
+        <div class="info-grid">
+          <div class="info-item"><span class="info-label">Degree</span><span>B.Sc Computer Science</span></div>
+          <div class="info-item"><span class="info-label">Duration</span><span>July 2019 – May 2022</span></div>
+        </div>
+        <div class="nav-hint"><span class="hint-dot ch-work"></span>Continue to Work →</div>
+      </div>
+
+      <div id="panel-work" class="panel">
+        <div class="work-top">
+          <div>
+            <div class="chapter-badge ch-work">Chapter 3</div>
+            <h1>Work & Career</h1>
+            <p class="chapter-sub">Full Stack Developer</p>
+          </div>
+          <a href="mailto:rohithkanna146@gmail.com" class="email-icon-btn" title="rohithkanna146@gmail.com">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+              <polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="skills-label">Skills</div>
+        <div class="skill-tags">
+          <span class="featured">Laravel</span>
+          <span class="featured">React</span>
+          <span>Node.js</span>
+          <span>NestJS</span>
+          <span>PHP</span>
+          <span>JavaScript</span>
+          <span>Three.js</span>
+          <span>AI (Basic)</span>
+        </div>
+
+        <div class="work-experience">
+          <a href="https://blazehexa.com/" target="_blank" rel="noopener" class="work-item-simple">
+            <div class="work-info">
+              <div class="work-name">Blaze Web Services Ltd <span class="work-tag live">Current</span></div>
+              <div class="work-sub">Jan 2025 – Present · blazehexa.com</div>
+            </div>
+            <span class="work-arrow">↗</span>
+          </a>
+
+          <a href="https://www.elroi.io/" target="_blank" rel="noopener" class="work-item-simple">
+            <div class="work-info">
+              <div class="work-name">Elroi Software Solution</div>
+              <div class="work-sub">Jan 2024 – Jan 2025 · elroi.io</div>
+            </div>
+            <span class="work-arrow">↗</span>
+          </a>
+
+          <a href="https://www.smiligence.in/" target="_blank" rel="noopener" class="work-item-simple">
+            <div class="work-info">
+              <div class="work-name">Smiligence</div>
+              <div class="work-sub">Aug 2022 – Dec 2023 · smiligence.in</div>
+            </div>
+            <span class="work-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Loading -->
+    <div id="loading" class="loading-screen">
+      <div class="load-inner">
+        <div class="load-cycle"><div class="wheel w-rear"></div><div class="frame-line"></div><div class="wheel w-front"></div></div>
+        <h2 class="load-text">Loading Journey</h2>
+        <div class="load-bar"><div class="load-fill"></div></div>
+      </div>
+    </div>
+
+    <!-- Mobile / Tablet Warning -->
+    <div id="mobile-warning" class="mobile-warning">
+      <div class="warn-card">
+        <div class="warn-icon">
+          <svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="5" y="2" width="14" height="20" rx="2.5"/>
+            <line x1="12" y1="18" x2="12.01" y2="18"/>
+          </svg>
+        </div>
+        <h2>Best Viewed on Desktop</h2>
+        <p class="warn-lead">This is an <strong>immersive 3D portfolio</strong> designed for larger screens and pointer input.</p>
+        <div class="warn-divider"></div>
+        <p class="warn-sub">To experience the full 3D journey:</p>
+        <ul class="warn-list">
+          <li>Open on a <strong>desktop</strong> or <strong>laptop</strong></li>
+          <li>Or enable <strong>"Desktop site"</strong> in your mobile browser menu</li>
+        </ul>
+        <div class="warn-tags">
+          <span>💻 Desktop</span>
+          <span>🖥 Laptop</span>
+          <span>🌐 Desktop Site</span>
+        </div>
+        <p class="warn-footer">RohithKanna M · Full Stack Developer</p>
+      </div>
+    </div>
+
+  </body>
+</html>
